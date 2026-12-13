@@ -1,0 +1,140 @@
+
+1. Git & GitHub – Learning Roadmap
+
+Level 1 – Basics
+
+1. What is Git?
+2. What is GitHub?
+3. Difference between Git and GitHub
+4. What is Version Control?
+5. What is a Repository?
+6. What is a Commit?
+   
+   Level 2 – Basic Commands
+7. git init
+8. git clone
+9. git status
+10. git add
+11. git commit
+12. git push
+13. git pull
+14. git fetch
+    
+    Level 3 – Branching
+15. What is a Branch?
+16. git branch
+17. git checkout
+18. git switch
+19. git merge
+20. git rebase
+    
+    Level 4 – Advanced Git
+21. git stash
+22. git reset
+23. git revert
+24. git cherry-pick
+25. Merge Conflict
+26. HEAD in Git
+27. .gitignore
+    
+    Level 5 – GitHub
+28. What is a Pull Request?
+29. What is a Fork?
+30. What is a Repository?
+31. What is Code Review?
+32. What is GitHub Actions?
+33. What is a README file?
+34. What is a Remote Repository?
+    
+    Level 6 – Real-Time Office Scenarios
+35. How do you create a new branch?
+36. How do you update your branch?
+37. How do you resolve merge conflicts?
+38. How do you undo a commit?
+39. How do you save unfinished changes?
+40. How do you raise a Pull Request?
+
+2. Important Git Interview Questions & Answers
+Q1. What is Git?
+Answer: Git is a version control system. It helps developers track changes in their code.
+
+Example:
+
+Imagine you are working on a Django project.
+- Monday: You create a login API.
+- Tuesday: You update the login API.
+- Wednesday: You accidentally delete some code.
+Git helps you track previous changes and recover your work.
+Q2. What is GitHub?
+Answer: GitHub is a cloud-based platform where developers store and manage their Git repositories. It helps developers collaborate with other team members.
+Q3. What is the difference between Git and GitHub?
+Git	GitHub
+Version control system	Cloud-based platform
+Installed on your computer	Accessed through the internet
+Tracks code changes	Hosts Git repositories
+Works locally	Helps team collaboration
+
+Q4. What is a Repository?
+Answer: A repository (repo) is a place where project files and their version history are stored.
+
+Example:
+
+Faceviz_new_UI_Backend is a repository.
+Q5. What is a Commit?
+Answer: A commit is a saved snapshot of your code changes in Git.
+
+Example:
+git add .
+git commit -m "Fixed login API"
+
+
+Q6. What is a Branch?
+Answer: A branch is a separate working area where developers can make changes without directly modifying the main branch.
+
+Example:
+git branch feature/login-api
+
+
+Q7. What is a Merge?
+Answer: Merge combines changes from one branch into another branch.
+
+Example:
+git switch main
+git merge feature/login-api
+
+
+Q8. What is a Pull Request?
+Answer: A Pull Request (PR) is a request to review and merge code changes from one branch into another branch on GitHub.
+Q9. What is Git Stash?
+Answer: Git stash temporarily saves your uncommitted changes so you can work on something else.
+git stash
+
+
+To get your changes back:
+git stash pop
+
+
+Q10. What is a Merge Conflict?
+Answer: A merge conflict happens when Git cannot automatically combine changes from different branches, usually because the same lines were modified.
+
+Developers must manually resolve the conflict.
+
+3. Most Important Git Commands for Interviews
+Command	Purpose
+git init	Initialize Git
+git clone	Download a repository
+git status	Check file status
+git add .	Stage changes
+git commit	Save changes
+git push	Upload commits
+git pull	Fetch and integrate changes
+git fetch	Download remote updates
+git branch	List branches
+git switch	Switch branches
+git merge	Combine branches
+git rebase	Replay commits on another base
+git stash	Temporarily save changes
+git log	View commit history
+git diff	Compare changes
+git revert	Undo a commit with a new commit
+git reset	Move branch history backward
